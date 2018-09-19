@@ -9,6 +9,8 @@
 ## 开发记录缘由
 小项目，大制作，纯凭个人兴趣驱动，更需累积点点滴滴，以佐他日所用，否则难以为继。
 
+# 设备相关分析及构想
+* [适用设备分析](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/device)
 
 # 硬件改造实作
 
