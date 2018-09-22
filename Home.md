@@ -30,10 +30,9 @@ C++/C 库用于构件扩展或纵深定制；Bash Shell 脚本配套常用命令
 
 大框架来源于细部，细部推敲彰显内里。
 
-### 按键习惯
+### 交互设计
 
-待续。。。
-
-### 文本输入
++ [按键](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/ui/button)
++ 文本输入
 
 待续。。。
