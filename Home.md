@@ -32,6 +32,8 @@ C++/C 库用于构件扩展或纵深定制；Bash Shell 脚本配套常用命令
 
 ### 交互设计
 
++ [图形界面](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/ui-gui)
++ [复杂配置](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/ui-config)
 + [按键](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/ui-button)
 + 文本输入
 
