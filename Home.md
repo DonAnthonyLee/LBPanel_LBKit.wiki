@@ -11,6 +11,7 @@
 
 # 设备相关分析及构想
 * [适用设备分析](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/device)
+* [底层系统](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/platform)
 
 # 硬件改造实作
 
@@ -23,6 +24,9 @@
 
 提供一个可扩展的用于低分辨率、少按键的面板操作界面开发环境，配套开发库及主面板常见实例功能（系统相关），编程语言为 C++/C/Bash Shell。
 C++/C 库用于构件扩展或纵深定制；Bash Shell 脚本配套常用命令支持简便开发。
+
+### 基本要求
++ [运行库](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/runtime)
 
 待续。。。
 
