@@ -23,8 +23,8 @@ Little Board application Kit
 <br>
 
 # 设备相关分析及构想
-* [适用设备分析](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/device)
-* [底层系统](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/platform)
+* [适用设备分析](https://github.com/DonAnthonyLee/LBPanel_LBKit/wiki/device)
+* [底层系统](https://github.com/DonAnthonyLee/LBPanel_LBKit/wiki/platform)
 
 
 <br>
@@ -36,7 +36,7 @@ Little Board application Kit
 C++/C 库用于构件扩展或纵深定制；Bash Shell 脚本配套常用命令支持简便开发。
 
 ## 基本要求
-+ [运行库](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/runtime)
++ [运行库](https://github.com/DonAnthonyLee/LBPanel_LBKit/wiki/runtime)
 
 
 <br>
@@ -48,14 +48,14 @@ C++/C 库用于构件扩展或纵深定制；Bash Shell 脚本配套常用命令
 
 ## 交互设计
 
-+ [图形界面](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/ui-gui)
-+ [复杂配置](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/ui-config)
-+ [按键](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/ui-button)
++ [图形界面](https://github.com/DonAnthonyLee/LBPanel_LBKit/wiki/ui-gui)
++ [复杂配置](https://github.com/DonAnthonyLee/LBPanel_LBKit/wiki/ui-config)
++ [按键](https://github.com/DonAnthonyLee/LBPanel_LBKit/wiki/ui-button)
 + 文本输入
 
 
 ## 动态模块
-+ [多面板设备](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/multi-panels)
++ [多面板设备](https://github.com/DonAnthonyLee/LBPanel_LBKit/wiki/multi-panels)
 
 
 <br>

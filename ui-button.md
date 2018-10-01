@@ -12,7 +12,7 @@
 
 ## 功能需求
 
-正如 [适用设备分析](https://github.com/DonAnthonyLee/npi_oled_panel/wiki/device) 中提到：两三个按键要使其不至于形同虚设，就需要从交互操作中频率最高的步骤出发去考虑设计功能。
+正如 [适用设备分析](https://github.com/DonAnthonyLee/LBPanel_LBKit/wiki/device) 中提到：两三个按键要使其不至于形同虚设，就需要从交互操作中频率最高的步骤出发去考虑设计功能。
 
 那么，先从按键自身出发，具备的特征是：
 + 按键的状态（按下、复位）
