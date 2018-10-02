@@ -8,6 +8,10 @@ Little Board application Kit
 
 项目初步考虑结合 OpenWrt 实现功能扩充或自定义，通过统一风格等，与 U-Boot 及 Linux Kernel 驱动等组成一个有机整体，并提供具备常见系统功能的实用面板实例。
 
+## <font color=#1010ff>项目状态</font>
+
+<font color=#ff1010>目前基本成型，未有完整固件，开发不紧不慢中（个人时间有限 :-) ）。目前仓库中所提供除了缺少 Linux 内核，其它必备的环境（仅指 H3）基本齐全。</font>
+
 ## 适用设备
 
 目前适用平台为 NanoPi NEO/NEO2(全志H3/H5) 系列迷你板 + OLED(SSD1306) 扩展附件。
