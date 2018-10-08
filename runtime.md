@@ -6,6 +6,10 @@
 
 项目我选用了之前自己造的“一个轮子”（ETK++）来作为基本运行库，原因是我可以随时裁剪至最小，而且个中长短也非常清楚。ETK++ 是多年前我仿效 BeOS API 做了一个框架、风格、甚至函数名称等都基本类同的跨平台自用工具集，后来又扩充一些，但是长期以来个人懒于撰写文档，因而部分内容多年后需要再翻查源码才能理解当时的思路。
 
+**为何 ETK++ 不再开源**
+
+[十年前的源码](https://github.com/HaikuArchives/EasyToolkitAndExtension)近期我才发现也在 GitHub 上（也许是 OSDrawer.net 管理员好心传了上去），但是我绝对不能容忍像 [BeFree](https://github.com/HaikuArchives/BeFree) 那样把 **E** 前缀全改为 **B** 前缀，几乎全盘照抄后有擅自更改成 LGPL 授权的荒唐行为！因此，改进后的 The EasyToolkit 将不再开源。
+
 ## Lite BeAPI
 
 当时并行的项目还有一个 LiteBeAPI，是在同好要求下做的其它平台下兼容 BeOS API 的库，其实只是一些解决差异性的宏定义和 inline 代码。
