@@ -42,7 +42,7 @@ C++/C 库用于构件扩展或纵深定制；Bash Shell 脚本配套常用命令
 ## 基本要求
 + [运行库](https://github.com/DonAnthonyLee/LBPanel_LBKit/wiki/runtime)
 + [C++编码原则](https://github.com/DonAnthonyLee/LBPanel_LBKit/wiki/cxx_rules)
-
++ 多线程相关
 
 <br>
 <br>
