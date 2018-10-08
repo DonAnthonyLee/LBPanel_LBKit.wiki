@@ -8,7 +8,7 @@
 
 **为何 ETK++ 不再开源**
 
-[十年前的源码](https://github.com/HaikuArchives/EasyToolkitAndExtension)近期我才发现也在 GitHub 上（也许是 OSDrawer.net 管理员好心传了上去），但是我绝对不能容忍像 [BeFree](https://github.com/HaikuArchives/BeFree) 那样把 **E** 前缀全改为 **B** 前缀，几乎全盘照抄后有擅自更改成 LGPL 授权的荒唐行为！因此，改进后的 The EasyToolkit 将不再开源。
+[十年前的源码](https://github.com/HaikuArchives/EasyToolkitAndExtension)近期我才发现也在 GitHub 上（也许是 OSDrawer.net 管理员好心传了上去），但是我绝对不能容忍像 [BeFree](https://github.com/HaikuArchives/BeFree) 那样把 **E** 前缀全改为 **B** 前缀，几乎全盘照抄后又擅自更改成 LGPL 授权的荒唐行为，连原作声明都未见半字！因此，改进后的 The EasyToolkit 将不再开源。
 
 ## Lite BeAPI
 
