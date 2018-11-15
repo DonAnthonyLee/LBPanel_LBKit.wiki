@@ -10,7 +10,7 @@ Little Board application Kit
 
 ## 项目状态
 
-目前基本成型，初步发布固件（现仅限于 NanoPi NEO）。
+目前基本成型，已初步发布适用平台（NEO/NEO2）固件。
 
 ## 适用设备
 
